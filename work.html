@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work - My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+  <header>
+    <nav>
+     <div class="logo" style="
+  font-family: 'Playfair Display', serif;
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #00d9ff;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #00ff88;
+  padding-bottom: 1px;
+  margin-right: 6px;
+">
+  Seif Elalami
+</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills & Education</a></li>
+        <li><a href="work.html" class="active">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="content-section">
+    <div class="container">
+      <h1>My Work</h1>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Fitpro</h3>
+          <p>A hybrid mobile and web application using microservices architecture. This project is focused on fitness and health management, and is still ongoing.</p>
+          <div class="project-tags">
+            <span class="tag">Microservices</span>
+            <span class="tag">Web</span>
+            <span class="tag">Mobile</span>
+            <span class="tag">Ongoing</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <h3>Secured Chat Rooms</h3>
+          <p>A platform where users can create chat rooms, assign students, and grade their submissions. Designed for secure communication and assignment management in educational settings.</p>
+          <div class="project-tags">
+            <span class="tag">Security</span>
+            <span class="tag">Chat</span>
+            <span class="tag">Assignments</span>
+            <span class="tag">Grading</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <h3>Java RMI Job Recruitment System</h3>
+          <p>A distributed job recruitment system built with Java RMI, enabling remote job postings, applications, and management.</p>
+          <div class="project-tags">
+            <span class="tag">Java</span>
+            <span class="tag">RMI</span>
+            <span class="tag">Recruitment</span>
+            <span class="tag">Distributed</span>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:32px;text-align:center;">
+        <h2 style="color:#00d9ff;font-size:1.5rem;">Featured Projects</h2>
+        <div id="project-countdown" style="font-size:2.5rem;font-weight:bold;color:#00ff88;">10</div>
+        <div style="color:#fff;">and counting...</div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Your Name. All Rights Reserved.</p>
+  </footer>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+    <script>
+      particlesJS('particles-js',{
+        particles: {
+          number: { value: 40, density: { enable: true, value_area: 700 }},
+          color: { value: "#00d9ff" },
+          shape: { type: "circle" },
+          opacity: { value: 0.35, random: true },
+          size: { value: 6, random: true },
+          line_linked: {
+            enable: true,
+            distance: 170,
+            color: "#00ff88",
+            opacity: 0.31,
+            width: 2
+          },
+          move: { enable: true, speed: 4, direction: "none", random: false, straight: false, out_mode: "out", bounce: false }
+        },
+        interactivity: {
+          detect_on: "canvas",
+          events: { onhover: { enable: true, mode: "repulse" }, onclick: { enable: true, mode: "push" }, resize: true },
+          modes: { repulse: { distance: 130 }, push: { particles_nb: 4 } }
+        },
+        retina_detect: true
+      });
+
+      // Animated countdown for featured projects
+      document.addEventListener('DOMContentLoaded', function() {
+        var el = document.getElementById('project-countdown');
+        if (!el) return;
+        var count = 0;
+        var target = 10;
+        var interval = setInterval(function() {
+          count++;
+          el.textContent = count;
+          if (count >= target) clearInterval(interval);
+        }, 120);
+      });
+    </script>
+</body>
+</html>

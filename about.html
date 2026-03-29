@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+  <header>
+    <nav>
+      <div class="logo" style="
+  font-family: 'Playfair Display', serif;
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #00d9ff;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #00ff88;
+  padding-bottom: 1px;
+  margin-right: 6px;
+">
+  Seif Elalami
+</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="skills.html">Skills & Education</a></li>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="content-section">
+    <div class="container">
+      <h1>About Me</h1>
+      <div class="about-content">
+        <div class="about-text">
+          <p>Hello! I'm a passionate web developer with a love for creating beautiful, user-friendly websites. I specialize in front-end development and have experience working with HTML, CSS, and JavaScript.</p>
+          <p>When I'm not coding, you can find me exploring new technologies, reading tech blogs, or working on personal projects. I believe in continuous learning and always strive to improve my skills.</p>
+          <p>My goal is to build digital experiences that make a difference and help businesses grow online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Seif Elalami. All Rights Reserved.</p>
+  </footer>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+  <script>
+    particlesJS('particles-js',{
+      particles: {
+        number: { value: 40, density: { enable: true, value_area: 700 }},
+        color: { value: "#00d9ff" },
+        shape: { type: "circle" },
+        opacity: { value: 0.35, random: true },
+        size: { value: 6, random: true },
+        line_linked: {
+          enable: true,
+          distance: 170,
+          color: "#00ff88",
+          opacity: 0.31,
+          width: 2
+        },
+        move: { enable: true, speed: 4, direction: "none", random: false, straight: false, out_mode: "out", bounce: false }
+      },
+      interactivity: {
+        detect_on: "canvas",
+        events: { onhover: { enable: true, mode: "repulse" }, onclick: { enable: true, mode: "push" }, resize: true },
+        modes: { repulse: { distance: 130 }, push: { particles_nb: 4 } }
+      },
+      retina_detect: true
+    });
+  </script>
+</body>
+</html>
