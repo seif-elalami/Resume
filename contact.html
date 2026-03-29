@@ -97,7 +97,7 @@
     </nav>
   </header>
 
-  <section class="content-section">
+  <section class="content-section fade-section">
     <div class="contact-display-container">
       <span class="contact-display-title">Contact Me</span>
       <div class="contact-list">
@@ -127,6 +127,23 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+    <script>
+      // Fade-in on scroll for sections
+      document.addEventListener('DOMContentLoaded', function() {
+        function revealSections() {
+          var sections = document.querySelectorAll('.fade-section');
+          var windowHeight = window.innerHeight;
+          sections.forEach(function(section) {
+            var sectionTop = section.getBoundingClientRect().top;
+            if (sectionTop < windowHeight - 80) {
+              section.classList.add('visible');
+            }
+          });
+        }
+        window.addEventListener('scroll', revealSections);
+        revealSections();
+      });
+    </script>
   <script>
     particlesJS('particles-js',{
       particles: {

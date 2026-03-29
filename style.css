@@ -1,3 +1,66 @@
+/* --- Compact Navbar for Mobile --- */
+@media (max-width: 600px) {
+  .main-navbar {
+    min-height: 32px;
+    padding: 0 2px;
+  }
+  .logo-floating {
+    font-size: 0.95rem;
+    margin-left: 2px;
+    top: 6px;
+    left: 2px;
+    padding-bottom: 0;
+    border-bottom-width: 1px;
+  }
+  .background-nav-links {
+    margin-right: 2px;
+    gap: 0.1rem;
+    top: 6px;
+    right: 2px;
+  }
+  .background-nav-links a {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.5rem;
+    border-radius: 5px;
+    min-width: 38px;
+    max-width: 80px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .background-nav-links li {
+    margin: 0;
+  }
+}
+/* === Section Fade-in Animation === */
+.fade-section {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.7s cubic-bezier(.23,1.04,.69,.97), transform 0.7s cubic-bezier(.23,1.04,.69,.97);
+}
+.fade-section.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* --- Improved Mobile Responsiveness --- */
+@media (max-width: 480px) {
+  .hero-content h1 { font-size: 1.2rem; }
+  .tagline { font-size: 0.9rem; }
+  .container h1 { font-size: 1.2rem; padding-bottom: 0.5rem; }
+  .container h2 { font-size: 1rem; }
+  .container { padding: 0.7rem 0.3rem; }
+  .project-card { padding: 1rem; }
+  .profile-pic { width: 120px; height: 120px; }
+  .btn { font-size: 0.7rem; padding: 0.6rem 1rem; }
+  .skills-subtitle { font-size: 0.8rem; }
+  .category-title { font-size: 0.7rem; }
+  .skill-badge { font-size: 0.7rem; padding: 0.4rem 0.7rem; }
+  .education-section h1 { font-size: 1.1rem; }
+  .education-item h3 { font-size: 0.9rem; }
+  .contact-display-title { font-size: 1.1rem !important; }
+  .contact-list { font-size: 0.8rem !important; }
+}
 /* === Reset and Body === */
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body {
